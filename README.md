@@ -9,6 +9,7 @@ open-source projects. Open to remote junior roles.
 | Project | What I fixed | PR |
 | --- | --- | --- |
 | [Inquirer.js](https://github.com/SBoudrias/Inquirer.js) | Password and number prompts kept showing an old error after the answer was accepted | [#2619](https://github.com/SBoudrias/Inquirer.js/pull/2619) |
+| [Zag](https://github.com/chakra-ui/zag) (Chakra UI) | Setting new values on a range slider was limited by its old thumb positions | [#3906](https://github.com/chakra-ui/zag/pull/3906) |
 | [MDXEditor](https://github.com/mdx-editor/editor) | Line breaks were lost when an edited document was saved as Markdown | [#1040](https://github.com/mdx-editor/editor/pull/1040) |
 
 ## Projects
