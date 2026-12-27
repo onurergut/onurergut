@@ -43,6 +43,11 @@ interactive command-line prompts. The `password` and `number` prompts kept
 showing an old validation error after the answer was accepted. Fixed and merged
 in [#2619](https://github.com/SBoudrias/Inquirer.js/pull/2619).
 
+**[MDXEditor](https://github.com/mdx-editor/editor)** — Markdown editor
+component for React. Hard line breaks became plain newlines when an edited
+document was saved as Markdown, so the lines ran together when rendered. Fixed
+and merged in [#1040](https://github.com/mdx-editor/editor/pull/1040).
+
 ## Stack
 
 Swift/SwiftUI, Python, TypeScript/Next.js, PostgreSQL, Redis, GitHub Actions.
