@@ -36,6 +36,13 @@ self-hosted Python service that runs a task through planning, implementation,
 pytest, a bandit scan, review and a documentation update, checking a per-project
 budget at every stage. Early prototype.
 
+## Open-source contributions
+
+**[Inquirer.js](https://github.com/SBoudrias/Inquirer.js)** — library for
+interactive command-line prompts. The `password` and `number` prompts kept
+showing an old validation error after the answer was accepted. Fixed and merged
+in [#2619](https://github.com/SBoudrias/Inquirer.js/pull/2619).
+
 ## Stack
 
 Swift/SwiftUI, Python, TypeScript/Next.js, PostgreSQL, Redis, GitHub Actions.
