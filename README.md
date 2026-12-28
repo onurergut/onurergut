@@ -39,9 +39,15 @@ Mac apps, written in Swift and built with AI coding tools:
   </tr>
 </table>
 
-**[Onur's Orchestration](https://github.com/onurergut/Onurs_Orchestration)** is
-a Python service that takes a coding task through planning, tests, a security
-scan and review. It is an early prototype.
+A Python service, still an early prototype:
+
+<table>
+  <tr>
+    <td><img src="https://raw.githubusercontent.com/onurergut/Onurs_Orchestration/main/docs/assets/logo.svg" width="48" alt=""></td>
+    <td><b><a href="https://github.com/onurergut/Onurs_Orchestration">Onur's Orchestration</a></b></td>
+    <td>Takes a coding task through planning, tests, a security scan and review</td>
+  </tr>
+</table>
 
 ## Tools I use
 
