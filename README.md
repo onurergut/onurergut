@@ -12,6 +12,7 @@ open-source projects. Open to remote junior roles.
 | [Zag](https://github.com/chakra-ui/zag) (Chakra UI) | Setting new values on a range slider was limited by its old thumb positions | [#3906](https://github.com/chakra-ui/zag/pull/3906) |
 | [MDXEditor](https://github.com/mdx-editor/editor) | Line breaks were lost when an edited document was saved as Markdown | [#1040](https://github.com/mdx-editor/editor/pull/1040) |
 | [Haraka](https://github.com/haraka/Haraka) (mail server) | A delayed email was bounced instead of retried when its queue file couldn't be renamed | [#3822](https://github.com/haraka/Haraka/pull/3822) |
+| [Haraka](https://github.com/haraka/Haraka) (mail server) | Bounce messages were missing the required status code when the other server didn't send one | [#3823](https://github.com/haraka/Haraka/pull/3823) |
 
 ## Projects
 
